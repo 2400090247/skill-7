@@ -1,0 +1,9 @@
+package com.example.skill7.service;
+
+import com.example.skill7.model.Course;
+import java.util.*;
+
+public class CourseService {
+    private final List<Course> courseList = new ArrayList<>();
+   
+}
