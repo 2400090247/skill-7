@@ -1,0 +1,12 @@
+package com.example.skill7.controller;
+
+import com.example.skill7.model.Course;
+import com.example.skill7.service.CourseService;
+import org.springframework.web.bind.annotation.*;
+import org.springframework.http.*;
+
+@RestController
+@RequestMapping("/courses")
+public class CourseController {
+    
+}
